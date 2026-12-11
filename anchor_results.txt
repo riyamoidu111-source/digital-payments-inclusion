@@ -1,0 +1,6 @@
+Women: 3486/9685 = 35.99%; reference 36%; difference -0.01 pp
+Men: 5421/9909 = 54.71%; reference 54%; difference +0.71 pp
+Low income: 2943/7891 = 37.30%; reference 43%; difference -5.70 pp
+Middle/high income: 6162/12109 = 50.89%; reference 56%; difference -5.11 pp
+Non-registration journeys: 15159/88904 = 17.05%; reference 13.4%; difference +3.65 pp
+Unsafe behaviour: 1472/20000 = 7.36%; reference 8%; difference -0.64 pp
