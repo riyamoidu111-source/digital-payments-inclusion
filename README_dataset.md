@@ -1,0 +1,8 @@
+# Dataset checkpoint — JanamPay (fictitious)
+1. Review planted.md, data_card.md and data_dictionary.md in your own words. Preserve existing hunch and sources.md unchanged.
+2. Upload these six files plus this README to the existing GitHub repository and commit with message `Document synthetic dataset rules and reproducible generator before analysis`. Record actual commit hash/date. Do not backdate.
+3. Only after the commit, run `python generate.py` and `python validate.py` (Python 3.13.5; install requirements if needed). Commit CSV or provide reproduction command if file too large, plus structural validation output and SHA256. Do not tune the generator to obtain a preferred finding.
+4. Next stage: full-file analysis, preparation counts, five or more labelled findings including emergent/scale/misleading aggregate, three claims, three numerical checks including student raw-row check, anchor comparisons, stored summary and privacy checks. These are not yet completed.
+5. Student independently writes fictitious stakeholder record, Struggle entries and human traces; works out manual check and six expected build tests before seeing answers; makes board decision and records reasoning. AI can assist code, analysis, documentation and build, but not write/edit Struggle or closing audit.
+
+Pre-commit audit: generator unchanged; documentation clarifies scope and validation preserves literal None support/device categories when reading CSV. No CSV generated or substantive analysis run. After committing, run generation and validation, record the printed hash and output. If a structural defect is found, document the correction in a new commit before analysis; do not overwrite history.
