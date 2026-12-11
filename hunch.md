@@ -1,0 +1,1 @@
+Based on my banking experience, the initial hunch is that lack of financial literacy, poor digital knowledge, unavailability of human assistance and language barriers are various factors that affect financial inclusion in ‘digital retail payments’. Besides, the effect of these factors is more on unprivileged people.
