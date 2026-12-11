@@ -18,7 +18,7 @@ assert (~human|(d.human_assistance_available&d.assistance_requested)).all()
 assert (d.independent_payment_success==(~reg&success&d.assistance_received.eq('None'))).all()
 assert d.journey_duration_minutes.gt(0).all()
 assert pd.to_datetime(d.journey_datetime).is_monotonic_increasing
-assert d.shape[1]==38
+assert d.shape[1]==39
 assert d.customer_id.notna().all() and d.journey_id.notna().all()
 assert d.assistance_received.isin(['None','Automated','Human']).all()
 assert (d.waiting_minutes.notna()==d.assistance_received.ne('None')).all()
