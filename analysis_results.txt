@@ -1,0 +1,139 @@
+SHA256 55ea81ef971b4165030733ac618a21be212f85c743aa9c3e4af3bc64ab7ad0cd shape (100000, 39) people 20000
+Preparation: all 100000 payment attempts 88904 registration 11096
+                           n  success  people
+journey_type                                 
+Account/IFSC transfer  13323    11845    9366
+QR payment             39895    35542   16293
+Registration           11096     8636    9208
+UPI transfer           35686    31681   15688
+                n  success  people
+outcome                           
+Abandoned    4913        0    4027
+Failed       7383        0    6112
+Successful  87704    87704   19382
+                         n  success      rate  people
+assistance_received                                  
+Automated             6590     3485  0.528832    5358
+Human                 3122     1916  0.613709    2805
+None                 79192    73667  0.930233   18670
+                                    n  success      rate  people
+difficulty assistance_received                                  
+False      None                 73745    70820  0.960336   18457
+True       Automated             6590     3485  0.528832    5358
+           Human                 3122     1916  0.613709    2805
+           None                  5447     2847  0.522673    4560
+                                                n  success      rate  people
+service_target_minutes assistance_received                                  
+5                      Automated             3440     1797  0.522384    3092
+                       Human                 1634     1010  0.618115    1553
+                       None                 43323    40342  0.931191   17018
+10                     Automated             3150     1688  0.535873    2813
+                       Human                 1488      906  0.608871    1399
+                       None                 35869    33325  0.929075   14721
+                                       n  success      rate  people
+digital_literacy language_barrier                                  
+High             False             20547    19149  0.931961    5055
+                 True               4657     4065  0.872880    1689
+Low              False             20621    17751  0.860821    5140
+                 True               4710     3759  0.798089    1691
+Medium           False             30867    27926  0.904720    7699
+                 True               7502     6418  0.855505    2619
+                        n  success      rate  people
+financial_literacy                                  
+High                28510    25396  0.890775    6010
+Low                 21069    18700  0.887560    4492
+Medium              39325    34972  0.889307    8399
+            n  success      rate  people
+income                                  
+High    18440    16417  0.890293    3799
+Low     32157    28527  0.887116    7258
+Middle  38307    34124  0.890803    7844
+                        count       sum      mean
+service_target_minutes                           
+5                        1634  10795.31  6.606677
+10                       1488  11795.07  7.926794
+Manual slice outcome
+Successful    17
+Failed         3
+Name: count, dtype: int64
+Cross-checks standard library: Counter({'Successful': 87704, 'Failed': 7383, 'Abandoned': 4913}) Counter({('False', 'None', 'Successful'): 70820, ('True', 'Automated', 'Successful'): 3485, ('True', 'None', 'Successful'): 2847, ('True', 'Automated', 'Failed'): 2000, ('True', 'Human', 'Successful'): 1916, ('False', 'None', 'Failed'): 1879, ('True', 'None', 'Failed'): 1684, ('True', 'Automated', 'Abandoned'): 1105, ('False', 'None', 'Abandoned'): 1046, ('True', 'None', 'Abandoned'): 916, ('True', 'Human', 'Failed'): 726, ('True', 'Human', 'Abandoned'): 480})
+['digital_literacy']                       n  success  people  need  success_pct   need_pct
+digital_literacy                                                      
+High              25204    23214    5358  1707    92.104428   6.772734
+Low               25331    21510    5421  5623    84.915716  22.198097
+Medium            38369    34344    8122  4765    89.509760  12.418880
+['language_barrier']                       n  success  people  need  success_pct   need_pct
+language_barrier                                                      
+False             72035    64826   17894  8218    89.992365  11.408343
+True              16869    14242    5999  3877    84.427056  22.982987
+['financial_literacy']                         n  success  people  need  success_pct   need_pct
+financial_literacy                                                      
+High                28510    25396    6010  3829    89.077517  13.430375
+Low                 21069    18700    4492  2965    88.755992  14.072808
+Medium              39325    34972    8399  5301    88.930706  13.479975
+['english_proficiency']                          n  success  people  need  success_pct   need_pct
+english_proficiency                                                      
+High                 18614    16628    4035  2354    89.330611  12.646395
+Low                  33926    29773    7132  5360    87.758651  15.799092
+Medium               36364    32667    7734  4381    89.833352  12.047630
+['income']             n  success  people  need  success_pct   need_pct
+income                                                      
+High    18440    16417    3799  2570    89.029284  13.937093
+Low     32157    28527    7258  4449    88.711634  13.835246
+Middle  38307    34124    7844  5076    89.080325  13.250842
+['area']                 n  success  people  need  success_pct   need_pct
+area                                                            
+Rural       39672    35199    8462  5637    88.725045  14.209014
+Semi-urban  22703    20265    4809  2956    89.261331  13.020306
+Urban       26529    23604    5630  3502    88.974330  13.200648
+['gender']                       n  success  people  need  success_pct   need_pct
+gender                                                                
+Man               47128    41987    9422  6429    89.091411  13.641572
+Other/not stated   1815     1614     382   238    88.925620  13.112948
+Woman             39961    35467    9097  5428    88.754035  13.583244
+['age_band']               n  success  people  need  success_pct   need_pct
+age_band                                                      
+60+       29956    26266    6385  4862    87.681934  16.230471
+Under 60  58948    52802   12516  7233    89.573862  12.270136
+['education']                   n  success  people  need  success_pct   need_pct
+education                                                         
+Higher        35268    31426    7488  4657    89.106272  13.204605
+None/primary  14161    12437    3068  2242    87.825719  15.832215
+Secondary     39475    35205    8345  5196    89.183027  13.162761
+['digital_literacy', 'language_barrier']                                        n  success  people  need  success_pct   need_pct
+digital_literacy language_barrier                                                      
+High             False             20547    19149    5055   974    93.196087   4.740351
+                 True               4657     4065    1689   733    87.287954  15.739747
+Low              False             20621    17751    5140  4121    86.082149  19.984482
+                 True               4710     3759    1691  1502    79.808917  31.889597
+Medium           False             30867    27926    7699  3123    90.472025  10.117601
+                 True               7502     6418    2619  1642    85.550520  21.887497
+['difficulty', 'assistance_received']                                     n  success  people  need  success_pct    need_pct
+difficulty assistance_received                                                       
+False      None                 73745    70820   18457     0    96.033629    0.000000
+True       Automated             6590     3485    5358  6590    52.883156  100.000000
+           Human                 3122     1916    2805  3122    61.370916  100.000000
+           None                  5447     2847    4560  2383    52.267303   43.748853
+['service_target_minutes', 'assistance_received']                                                 n  success  people  need  success_pct    need_pct
+service_target_minutes assistance_received                                                       
+5                      Automated             3440     1797    3092  3440    52.238372  100.000000
+                       Human                 1634     1010    1553  1634    61.811506  100.000000
+                       None                 43323    40342   17018  1241    93.119128    2.864529
+10                     Automated             3150     1688    2813  3150    53.587302  100.000000
+                       Human                 1488      906    1399  1488    60.887097  100.000000
+                       None                 35869    33325   14721  1142    92.907525    3.183808
+Safety proxy distinct payment users                     size  sum      mean
+financial_literacy                     
+High                6010  104  0.017304
+Low                 4492  688  0.153161
+Medium              8399  598  0.071199
+Difficulty by prior success and target                                size   sum      mean
+service_target_minutes prior                       
+5                      False   4451   887  0.199281
+                       True   43946  7022  0.159787
+10                     False  16719  3279  0.196124
+                       True   23788  3971  0.166933
+Need by difficulty              size    sum      mean
+difficulty                        
+False       73745      0  0.000000
+True        15159  12095  0.797876
